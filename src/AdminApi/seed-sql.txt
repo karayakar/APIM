@@ -1,0 +1,17 @@
+INSERT OR IGNORE INTO "Tenants"("Id","Name","Enabled")
+VALUES ('00000000-0000-0000-0000-000000000001','demo-tenant',1);
+
+INSERT OR IGNORE INTO "Plans"("Id","Name","RequestsPerMinute","Burst")
+VALUES ('00000000-0000-0000-0000-000000000001','basic',120,60);
+
+INSERT OR IGNORE INTO "Consumers"("Id","TenantId","Name","ApiKeyHash","Enabled","PlanId")
+VALUES ('00000000-0000-0000-0000-000000000001','00000000-0000-0000-0000-000000000001','demo-consumer',
+'00b89a6c9c0015eb235ab4efa92b93b9e7765d35e251094c292b8cb2434c344f',1,
+'00000000-0000-0000-0000-000000000001');
+
+INSERT OR IGNORE INTO "Upstreams"("Id","Scheme","Host","Port","PathBase","ValidateServerCert")
+VALUES ('00000000-0000-0000-0000-0000000000aa','http','localhost',8081,'',1);
+
+INSERT OR IGNORE INTO "ApiRoutes"("Id","TenantId","Name","Protocol","MatchHost","MatchPathPrefix","ListenPort","RequireHttps","EnableWebSockets","EnableIdempotency","EnableRateLimit","EnableIpFilter","AllowedCidrsCsv","UpstreamId","RequestsPerMinute","Burst")
+VALUES ('00000000-0000-0000-0000-0000000000bb','00000000-0000-0000-0000-000000000001','echo-http',
+0,'localhost','/',8080,0,1,1,1,0,NULL,'00000000-0000-0000-0000-0000000000aa',120,60);

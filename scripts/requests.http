@@ -1,0 +1,11 @@
+### GET
+GET http://localhost:8080/echo/get
+X-API-Key: dev-123
+
+### POST with idempotency
+POST http://localhost:8080/echo/post
+X-API-Key: dev-123
+Idempotency-Key: order-42
+Content-Type: application/json
+
+{ "hello": "world" }

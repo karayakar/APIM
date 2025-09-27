@@ -1,0 +1,18 @@
+# Build results
+bin/
+obj/
+out/
+# VS Code
+.vscode/
+# Rider
+.idea/
+# User secrets
+**/Secrets/
+# dotnet tools cache
+.tools/
+# OS
+.DS_Store
+Thumbs.db
+# Logs
+logs/
+*.log

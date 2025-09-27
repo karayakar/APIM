@@ -1,0 +1,17 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "src\\GatewayHost\\Ayla.GatewayHost.csproj",
+        "Action": "Start",
+        "DebugTarget": "Ayla.GatewayHost"
+      },
+      {
+        "Path": "src\\AdminApi\\Ayla.AdminApi.csproj",
+        "Action": "Start",
+        "DebugTarget": "Ayla.AdminApi"
+      }
+    ]
+  }
+]

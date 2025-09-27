@@ -1,0 +1,127 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\yapzekai\\Ayla.APIM\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6E82DBBB-9C5A-4DC4-934A-DB48E788B2E9}|src\\Gateway.Data\\Ayla.Gateway.Data.csproj|e:\\yapzekai\\ayla.apim\\src\\gateway.data\\ayla.gateway.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6E82DBBB-9C5A-4DC4-934A-DB48E788B2E9}|src\\Gateway.Data\\Ayla.Gateway.Data.csproj|solutionrelative:src\\gateway.data\\ayla.gateway.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E82DBBB-9C5A-4DC4-934A-DB48E788B2E9}|src\\Gateway.Data\\Ayla.Gateway.Data.csproj|e:\\yapzekai\\ayla.apim\\src\\gateway.data\\migrations\\20250927203618_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E82DBBB-9C5A-4DC4-934A-DB48E788B2E9}|src\\Gateway.Data\\Ayla.Gateway.Data.csproj|solutionrelative:src\\gateway.data\\migrations\\20250927203618_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B363AA5-E078-4525-BCDA-9FE87DD07C0B}|src\\AdminApi\\Ayla.AdminApi.csproj|e:\\yapzekai\\ayla.apim\\src\\adminapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B363AA5-E078-4525-BCDA-9FE87DD07C0B}|src\\AdminApi\\Ayla.AdminApi.csproj|solutionrelative:src\\adminapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Ayla.Gateway.Data",
+              "DocumentMoniker": "E:\\yapzekai\\Ayla.APIM\\src\\Gateway.Data\\Ayla.Gateway.Data.csproj",
+              "RelativeDocumentMoniker": "src\\Gateway.Data\\Ayla.Gateway.Data.csproj",
+              "ToolTip": "E:\\yapzekai\\Ayla.APIM\\src\\Gateway.Data\\Ayla.Gateway.Data.csproj",
+              "RelativeToolTip": "src\\Gateway.Data\\Ayla.Gateway.Data.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-27T20:38:13.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20250927203618_Init.cs",
+              "DocumentMoniker": "E:\\yapzekai\\Ayla.APIM\\src\\Gateway.Data\\Migrations\\20250927203618_Init.cs",
+              "RelativeDocumentMoniker": "src\\Gateway.Data\\Migrations\\20250927203618_Init.cs",
+              "ToolTip": "E:\\yapzekai\\Ayla.APIM\\src\\Gateway.Data\\Migrations\\20250927203618_Init.cs",
+              "RelativeToolTip": "src\\Gateway.Data\\Migrations\\20250927203618_Init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:37:42.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\yapzekai\\Ayla.APIM\\src\\AdminApi\\Program.cs",
+              "RelativeDocumentMoniker": "src\\AdminApi\\Program.cs",
+              "ToolTip": "E:\\yapzekai\\Ayla.APIM\\src\\AdminApi\\Program.cs",
+              "RelativeToolTip": "src\\AdminApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:37:29.42Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
